@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Café Central</title>
+
+  <link rel="stylesheet" href="css/index.css">
+</head>
+<body>
+
+<header class="header" id="header">
+  <div class="logo-box">
+    <img src="fotos/logo.png">
+    <div>
+      <strong>Café Central</strong>
+      <span>Desde 1975</span>
+    </div>
+  </div>
+
+  <nav class="nav" id="navMenu">
+    <a href="#menu">Menú</a>
+    <a href="#opiniones">Opiniones</a>
+    <a href="#mensaje">Contacto</a>
+  </nav>
+
+  <button class="hamburger" id="menuBtn">☰</button>
+</header>
+
+<section class="hero">
+  <div class="hero-overlay container">
+    <div class="hero-content">
+      <h1>El sabor que acompaña la ciudad</h1>
+      <p>50 años sirviendo café artesanal en Tegucigalpa.</p>
+    </div>
+  </div>
+</section>
+
+<section id="menu" class="menu container">
+  <header class="section-title col-12">
+    <h2>Especialidades</h2>
+    <p>Nuestros cafés insignia</p>
+  </header>
+
+  <div class="menu-grid col-12">
+
+    <article class="item"><img src="fotos/cafe1.jpg"><div class="info"><h3>Espresso</h3><span>L70</span></div></article>
+    <article class="item"><img src="fotos/cafe2.jpg"><div class="info"><h3>Americano</h3><span>L65</span></div></article>
+    <article class="item"><img src="fotos/cafe3.jpg"><div class="info"><h3>Cappuccino</h3><span>L85</span></div></article>
+    <article class="item"><img src="fotos/cafe4.jpg"><div class="info"><h3>Latte</h3><span>L90</span></div></article>
+    <article class="item"><img src="fotos/cafe5.jpg"><div class="info"><h3>Moka</h3><span>L95</span></div></article>
+    <article class="item"><img src="fotos/cafe6.jpg"><div class="info"><h3>Cold Brew</h3><span>L85</span></div></article>
+    <article class="item"><img src="fotos/cafe7.jpg"><div class="info"><h3>Olla</h3><span>L80</span></div></article>
+    <article class="item"><img src="fotos/cafe8.jpg"><div class="info"><h3>Flat</h3><span>L88</span></div></article>
+    <article class="item"><img src="fotos/cafe9.jpg"><div class="info"><h3>Ristretto</h3><span>L75</span></div></article>
+    <article class="item"><img src="fotos/cafe10.jpg"><div class="info"><h3>Cortado</h3><span>L72</span></div></article>
+    <article class="item"><img src="fotos/cafe11.jpg"><div class="info"><h3>Irish</h3><span>L105</span></div></article>
+    <article class="item"><img src="fotos/cafe12.jpg"><div class="info"><h3>Vienés</h3><span>L98</span></div></article>
+    <article class="item"><img src="fotos/cafe13.jpg"><div class="info"><h3>Dalgona</h3><span>L90</span></div></article>
+    <article class="item"><img src="fotos/cafe14.jpg"><div class="info"><h3>Affogato</h3><span>L100</span></div></article>
+    <article class="item"><img src="fotos/cafe15.jpg"><div class="info"><h3>Filtrado</h3><span>L75</span></div></article>
+
+  </div>
+</section>
+
+<section id="opiniones" class="reviews container">
+  <h2 class="col-12">Clientes Felices</h2>
+
+  <div class="reviews-grid col-12">
+    <blockquote>Perfecto antes del trabajo<strong>Ana</strong></blockquote>
+    <blockquote>Tradición<strong>Carlos</strong></blockquote>
+    <blockquote>Mi parada diaria<strong>Sofía</strong></blockquote>
+  </div>
+</section>
+
+<section id="mensaje" class="contact container">
+  <h2 class="col-12">Contáctanos</h2>
+
+  <form id="contactForm" class="col-12">
+    <input id="nombre" type="text" placeholder="Nombre">
+    <input id="correo" type="email" placeholder="Correo">
+    <textarea id="mensajeTxt" placeholder="Mensaje"></textarea>
+    <button type="submit">Enviar</button>
+    <p id="formMsg"></p>
+  </form>
+</section>
+
+<footer class="footer">
+  © 2026 Café Central
+</footer>
+
+<script src="JavaS/index.js"></script>
+</body>
+</html>
